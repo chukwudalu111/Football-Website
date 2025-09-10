@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    font-family: italic;
+    background:black;
+    color: white;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:black;
+    color: #fff;
+    padding: 10px 15px;
+}
+
+.logo{
+    font-size:relative ;
+    font-weight: bold;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    height: 100%;
+}
+nav ul  a{
+    color: white;
+    text-decoration: none;
+    font-family: italic;
+    font-weight: 600;
+    font-size: 17px;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+nav ul a:hover{
+    background:black; color: white;
+}
+
+
+
